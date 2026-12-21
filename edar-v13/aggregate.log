@@ -1,0 +1,14 @@
+
+Started 2026-12-21T01:49:46.136051+00:00
+72/72 folds (48/48 new); metric parity 288/288, stage parity 1980/1980; complete=True
+                     policy  budget  folds  hits  mapped_stages   recall  evidence_precision  fa_per_h
+ p0_anchor_preferred_fusion     0.1     48   221            330 0.669697            0.933463  0.041724
+ p0_anchor_preferred_fusion     1.0     48   221            330 0.669697            0.879656  0.102223
+              p0_max_fusion     0.1     48   221            330 0.669697            0.933817  0.041202
+              p0_max_fusion     1.0     48   221            330 0.669697            0.878428  0.103267
+raw_semantic_stage_balanced     0.1     48   220            330 0.666667            0.962073  0.022774
+raw_semantic_stage_balanced     1.0     48   220            330 0.666667            0.903363  0.078928
+        sparse_only_matched     0.1     48   217            330 0.657576            0.930634  0.030076
+        sparse_only_matched     1.0     48   214            330 0.648485            0.870126  0.080492
+    structured_only_matched     0.1     48   220            330 0.666667            0.951643  0.022774
+    structured_only_matched     1.0     48   221            330 0.669697            0.871109  0.087099
