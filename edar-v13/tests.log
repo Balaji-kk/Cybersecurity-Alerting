@@ -1,0 +1,16 @@
+
+Started 2026-12-20T23:17:54.353772+00:00
+2/72 folds (1/48 new); metric parity 4/4, stage parity 24/24; complete=False
+                     policy  budget  folds  hits  mapped_stages  recall  evidence_precision  fa_per_h
+ p0_anchor_preferred_fusion     0.1      1     6              6     1.0            1.000000  0.000000
+ p0_anchor_preferred_fusion     1.0      1     6              6     1.0            0.847826  0.729589
+              p0_max_fusion     0.1      1     6              6     1.0            1.000000  0.000000
+              p0_max_fusion     1.0      1     6              6     1.0            0.847826  0.729589
+raw_semantic_stage_balanced     0.1      1     6              6     1.0            1.000000  0.000000
+raw_semantic_stage_balanced     1.0      1     6              6     1.0            0.847826  0.729589
+        sparse_only_matched     0.1      1     6              6     1.0            1.000000  0.000000
+        sparse_only_matched     1.0      1     6              6     1.0            0.847826  0.729589
+    structured_only_matched     0.1      1     6              6     1.0            1.000000  0.000000
+    structured_only_matched     1.0      1     6              6     1.0            0.847826  0.729589
+Incomplete replay replication; do not promote partial results to full validation.
+9102 fixture: original 20 rows; 5 matched/release selections; test-label invariance; seed-specific parity; paired bootstrap and no-alert checks passed
