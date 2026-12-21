@@ -1,0 +1,3 @@
+# EDAR V13 reproducibility artifacts
+
+This directory contains the original fusion and precision-validation protocols, dependency pins, environment listing, smoke-test log and completed aggregate log copied from the research archive. The aggregate log reports 72/72 folds, including 48/48 new replay folds. The smoke-test log is not the final aggregate. The original V3 implementation remains separate. The executable V13 notebook and exact input files are not included in this directory; independent end-to-end reproduction has not been verified. See README_CONFIRM.md for the original run instructions.
