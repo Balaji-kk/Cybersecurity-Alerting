@@ -1,0 +1,32 @@
+{
+  "source": "hash-verified normalized inputs",
+  "scenarios": 8,
+  "normalized_record_count": 2655236,
+  "core_rows": 1440,
+  "matched_rows": 238,
+  "pilot_checkpoint_rows": 480,
+  "operating_point_rows": 480,
+  "replication_B1": {
+    "raw_semantic_stage_balanced": {
+      "folds": 48,
+      "hours": 5752.1050000000005,
+      "false_releases": 454,
+      "strict_false_releases": 10,
+      "unknown_containing_false_releases": 444,
+      "emitted": 4698,
+      "fa_per_h": 0.07892762736424318,
+      "evidence_precision": 0.9033631332481907
+    },
+    "p0_anchor_preferred_fusion": {
+      "folds": 48,
+      "hours": 5752.1050000000005,
+      "false_releases": 588,
+      "strict_false_releases": 10,
+      "unknown_containing_false_releases": 578,
+      "emitted": 4886,
+      "fa_per_h": 0.10222344689465855,
+      "evidence_precision": 0.8796561604584527
+    }
+  },
+  "boundary": "Archived release counts checked for arithmetic and consistency; release indices and event attribution not independently regenerated."
+}
