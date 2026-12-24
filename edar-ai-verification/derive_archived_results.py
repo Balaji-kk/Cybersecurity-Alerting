@@ -54,6 +54,9 @@ pd.DataFrame(rows).to_csv(out/'stage_set_overlap.csv',index=False)
 pd.DataFrame(changes).to_csv(out/'budget_stage_changes.csv',index=False)
 pd.DataFrame(paired).to_csv(out/'paired_stage_overlap.csv',index=False)
 pd.DataFrame(complement).to_csv(out/'complementary_stage_observations.csv',index=False)
+from decision_complementarity import derive, self_test
+self_test()
+derive(D,F,POL,k,budgets,out)
 # Report conditional groups and their aggregate exposure; do not average per-fold precisions.
 def pooled(z):
  n=z.mapped_stages.sum(); h=z.hits.sum(); E=z.emitted.sum(); T=z.hours.sum(); f=z.false_alerts.sum(); strict=z.strict_false_alerts.sum()
