@@ -22,7 +22,7 @@ python -m pip install -r requirements.txt
 python verify_edar.py --archive /path/to/unpacked-verification --out reproduced
 ```
 
-The verifier checks all 148 file hashes against the pinned original manifest, generates eight CSVs and three figures through `derive_archived_results.py`, and compares every cell in the eight CSVs to the expected snapshots (exact nonnumeric values and numeric tolerance). It checks that the figures were generated, not their pixel-for-pixel identity across platforms. Choose an output directory outside the input archive.
+The verifier checks all 148 file hashes against the pinned original manifest, generates nine CSVs and three figures through `derive_archived_results.py`, and compares every cell in the nine CSVs to the expected snapshots (exact nonnumeric values and numeric tolerance). It checks that the figures were generated, not their pixel-for-pixel identity across platforms. Choose an output directory outside the input archive.
 
 The derivation can also be run without the snapshot check:
 
@@ -30,7 +30,7 @@ The derivation can also be run without the snapshot check:
 python derive_archived_results.py --archive /path/to/unpacked-verification --out reproduced
 ```
 
-The archived-outcome analysis includes stage-set union/complementarity, budget-stage gains and losses, paired stage overlap, pilot winner attribution, pooled scenario/regime breakdowns, validation-to-test budget transfer and release dynamics. The expected CSVs are serialized in `expected_derived_results.json`. No raw telemetry or new experimental results are added.
+The archived-outcome analysis includes stage-set union/complementarity, budget-stage gains and losses, paired stage overlap, pilot winner attribution, pooled scenario/regime breakdowns, validation-to-test budget transfer and release dynamics. The expected CSVs are serialized in `expected_derived_results.json`. The target-aware Decision Complementarity Audit (DCA) is implemented in `decision_complementarity.py`. It preserves aligned deadline-credited stage identities and classifies additional standalone credit, realized complementary gains, anchor losses, fusion-only gains, and unconverted complements. It reports target shortfall (default 80% mapped-stage recall), retention, conversion and paired conservative false-release deltas for each cohort/budget/fusion; zero-denominator ratios are undefined (empty CSV cells). The standalone union is descriptive, not a jointly feasible oracle. DCA is offline evaluation, not an online routing or threshold selection rule. Synthetic edge cases are checked before derivation. No raw telemetry or new training/replay outcomes are added.
 
 For the earlier integrity, timing, attribution and endpoint checks, use the scripts in the extracted original archive as documented in its README. In particular, the endpoint verifier checks counts and exposure; regenerating emitted events requires the original exact inputs and a full replay as described there.
 
