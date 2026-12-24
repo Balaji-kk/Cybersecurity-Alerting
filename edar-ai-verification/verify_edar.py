@@ -37,7 +37,7 @@ def verify_archive(root: Path) -> None:
 
 def verify_results(out: Path) -> None:
     expected = json.loads((HERE / "expected_derived_results.json").read_text(encoding="utf-8"))
-    require(len(expected) == 8, "unexpected derived table count")
+    require(len(expected) == 9, "unexpected derived table count")
     for name, csv_text in expected.items():
         require(Path(name).name == name and name.endswith(".csv"), f"unexpected table name: {name}")
         actual = pd.read_csv(out / name)
@@ -52,7 +52,7 @@ def verify_results(out: Path) -> None:
     for name in ("operating_points.png", "pilot_replication_contrast.png", "pilot_winner_share.png"):
         p = out / name
         require(p.is_file() and p.stat().st_size > 0, f"missing generated figure: {name}")
-    print("PASS: all eight derived CSV snapshots agree and all three figures were generated.", flush=True)
+    print("PASS: all nine derived CSV snapshots agree and all three figures were generated.", flush=True)
 
 
 def main() -> None:
@@ -60,7 +60,7 @@ def main() -> None:
     parser.add_argument("--archive", type=Path, required=True,
                         help="Unpacked V13 verification archive directory (contains SHA256SUMS.json).")
     parser.add_argument("--out", type=Path, required=True,
-                        help="Directory for eight reproduced CSVs and three figures.")
+                        help="Directory for nine reproduced CSVs and three figures.")
     args = parser.parse_args()
     root = args.archive.resolve()
     out = args.out.resolve()
