@@ -17,6 +17,8 @@ python verify_snapshot.py
 ```
 This verifies publication-file hashes, the frozen code identities, checkpoint identities, stored diagnostic counts and the pooled scored tables by re-aggregating archived checkpoints. This is verification of archived outcomes, not an independent classifier rerun.
 
+To reproduce the exploratory, post hoc scenario-cluster bootstrap recall-difference intervals (10,000 resamples; standard library only), run `python bootstrap_intervals.py` from this directory. The script was added after the scored outcomes were known and is not part of the locked intervention protocol.
+
 ## Exact replay and scoring (requires original inputs)
 1. Obtain the exact normalized V13 inputs `alerts.parquet`, `labels.parquet` and `stages.parquet` from the author subject to dataset terms; place them in `inputs/normalized/`. Obtain or reconstruct the eight frozen feature Parquets in `raw_features/`. Their SHA-256 identities are recorded in `inputs/experiment_identity.json` and `inputs/pilot/independent/config.json`. The original AIT-ADS data are available at https://doi.org/10.5281/zenodo.8263181, with paper DOI https://doi.org/10.1145/3675741.3675748 (M. Landauer, F. Skopik, M. Wurzenberger). See the [original V13 rerun instructions](../edar-v13/verification/full_rerun_instructions.md). The public data download alone is not guaranteed to reproduce the frozen normalized files.
 2. Extract the exact historical controls from the existing public verification archive:
