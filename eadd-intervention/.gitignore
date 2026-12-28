@@ -1,0 +1,8 @@
+# Exact data and feature inputs remain outside the public repository.
+inputs/normalized/
+raw_features/
+historical/*.csv
+__pycache__/
+*.pyc
+.venv/
+*.tmp

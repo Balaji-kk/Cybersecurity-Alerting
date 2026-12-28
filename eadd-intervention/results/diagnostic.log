@@ -1,0 +1,25 @@
+Completed fox
+Completed harrison
+Completed russellmitchell
+Completed santos
+Completed shaw
+Completed wardbeck
+Completed wheeler
+Completed wilson
+Historical stage parity 330 / 330
+condition  width  reference_hop        arm  observations  available  feasible  unavailable  window_deadline  relaxed_ceiling  median_first_eligible_tick_s
+      all    300             30   baseline           330        279       279           51                0         0.845455                          39.0
+      all    300             30 half_delay           330        301       300           29                1         0.909091                          37.5
+      all    300             30   half_hop           330        279       279           51                0         0.845455                          32.0
+      all    900             60   baseline           330        279       277           51                2         0.839394                          62.0
+      all    900             60 half_delay           330        301       300           29                1         0.909091                          59.0
+      all    900             60   half_hop           330        279       279           51                0         0.845455                          39.0
+                     policy  budget  folds   n  hits  precision  fa_per_h  false_releases  below_threshold  rescued  lost  geometry_or_cooldown_changed_folds
+ p0_anchor_preferred_fusion   0.100     48 330   221   0.933463  0.041724             240               46        0     0                                   0
+ p0_anchor_preferred_fusion   0.387     48 330   221   0.885075  0.093705             539               46        0     0                                   6
+ p0_anchor_preferred_fusion   0.500     48 330   221   0.880557  0.101354             583               46        0     0                                   8
+ p0_anchor_preferred_fusion   1.000     48 330   221   0.879656  0.102223             588               46        0     0                                   8
+raw_semantic_stage_balanced   0.100     48 330   220   0.962073  0.022774             131               47        0     0                                   0
+raw_semantic_stage_balanced   0.387     48 330   220   0.905171  0.074929             431               47        0     0                                   6
+raw_semantic_stage_balanced   0.500     48 330   220   0.904235  0.078232             450               47        0     0                                   8
+raw_semantic_stage_balanced   1.000     48 330   220   0.903363  0.078928             454               47        0     0                                   8

@@ -1,0 +1,32 @@
+REPLAY 9104 independent fox 15.0
+REPLAY 9104 independent harrison 17.9
+REPLAY 9104 independent russellmitchell 0.8
+REPLAY 9104 independent santos 2.5
+REPLAY 9104 independent shaw 1.3
+REPLAY 9104 independent wardbeck 2.6
+REPLAY 9104 independent wheeler 18.0
+REPLAY 9104 independent wilson 14.1
+FIT 9104 independent fox 37.2
+PREDICT 9104 independent fox 19.5
+COMPLETE 9104 independent fox [('baseline', 5, 7, 0.0), ('higher_budget', 5, 7, 0.0), ('half_delay', 6, 7, 0.05003), ('half_hop', 5, 7, 0.0)] 59.9
+FIT 9104 independent harrison 48.9
+PREDICT 9104 independent harrison 13.2
+COMPLETE 9104 independent harrison [('baseline', 4, 7, 0.0), ('higher_budget', 4, 7, 0.0), ('half_delay', 5, 7, 0.0), ('half_hop', 4, 7, 0.0)] 63.6
+FIT 9104 independent russellmitchell 62.9
+PREDICT 9104 independent russellmitchell 6.6
+COMPLETE 9104 independent russellmitchell [('baseline', 5, 7, 0.0), ('higher_budget', 5, 7, 0.0), ('half_delay', 5, 7, 0.0), ('half_hop', 5, 7, 0.0)] 71.1
+FIT 9104 independent santos 51.2
+PREDICT 9104 independent santos 17.1
+COMPLETE 9104 independent santos [('baseline', 6, 7, 0.0), ('higher_budget', 6, 7, 0.0), ('half_delay', 6, 7, 0.02086), ('half_hop', 6, 7, 0.0)] 70.5
+FIT 9104 independent shaw 40.7
+PREDICT 9104 independent shaw 21.5
+COMPLETE 9104 independent shaw [('baseline', 4, 7, 0.0), ('higher_budget', 4, 7, 0.0), ('half_delay', 4, 7, 0.0), ('half_hop', 4, 7, 0.0)] 64.0
+FIT 9104 independent wardbeck 19.9
+PREDICT 9104 independent wardbeck 29.7
+COMPLETE 9104 independent wardbeck [('baseline', 6, 7, 0.0), ('higher_budget', 6, 7, 0.0), ('half_delay', 5, 7, 0.0), ('half_hop', 6, 7, 0.0)] 52.4
+FIT 9104 independent wheeler 4.6
+PREDICT 9104 independent wheeler 34.4
+COMPLETE 9104 independent wheeler [('baseline', 3, 6, 0.10842), ('higher_budget', 4, 6, 0.65052), ('half_delay', 4, 6, 0.18348), ('half_hop', 3, 6, 0.15846)] 41.7
+FIT 9104 independent wilson 22.6
+PREDICT 9104 independent wilson 27.6
+COMPLETE 9104 independent wilson [('baseline', 5, 7, 0.0), ('higher_budget', 6, 7, 0.33371), ('half_delay', 5, 7, 0.0), ('half_hop', 5, 7, 0.0)] 52.1

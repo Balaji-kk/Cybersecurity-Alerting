@@ -43,3 +43,10 @@ The intended goal is timely alerting while retaining useful detection coverage a
 - [Pinned experimental source snapshot](https://github.com/Balaji-kk/DAFAC-Cybersecurity-Research/commit/49581ea67b45539715a9885c1152765984ce9240)
 
 Earlier workflows in .github/workflows/ are preserved as historical experiments, not the current manuscript evaluation protocol. Results are exploratory, not independent confirmation. The source release excludes raw and normalized data, trained models, full traces and private cloud deployment details. Complete raw-data reproduction and independent raw timestamp alignment verification remain outstanding. No new experiment was run for this documentation revision.
+
+## EADD intervention experiment (supplemental)
+
+- [Intervention protocol, implementation and reproducibility instructions](eadd-intervention/README.md)
+- [Diagnostic and partial scored results](eadd-intervention/RESULTS.md)
+
+The diagnostic evaluation covers 48 new disruption folds on the same eight AIT-ADS scenarios. The public scored snapshot contains 8 of 48 planned folds and is explicitly incomplete. The release contains source, hashes and derived outcomes, not raw or normalized telemetry or feature Parquets. It does not alter the earlier frozen archives.

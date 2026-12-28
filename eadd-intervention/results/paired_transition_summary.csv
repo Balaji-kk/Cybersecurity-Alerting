@@ -1,0 +1,15 @@
+width,reference_hop,intervention,category_before,category_after,count
+300,30,half_delay,evidence_unavailable,evidence_unavailable,29
+300,30,half_delay,evidence_unavailable,feasible,21
+300,30,half_delay,evidence_unavailable,window_deadline,1
+300,30,half_delay,feasible,feasible,279
+300,30,half_hop,evidence_unavailable,evidence_unavailable,51
+300,30,half_hop,feasible,feasible,279
+900,60,half_delay,evidence_unavailable,evidence_unavailable,29
+900,60,half_delay,evidence_unavailable,feasible,21
+900,60,half_delay,evidence_unavailable,window_deadline,1
+900,60,half_delay,feasible,feasible,277
+900,60,half_delay,window_deadline,feasible,2
+900,60,half_hop,evidence_unavailable,evidence_unavailable,51
+900,60,half_hop,feasible,feasible,277
+900,60,half_hop,window_deadline,feasible,2

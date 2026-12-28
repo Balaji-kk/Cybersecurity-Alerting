@@ -1,0 +1,9 @@
+seed,condition,test,seconds,validation_recommended,validation_unavailable,validation_detected,validation_below_threshold
+9104,independent,fox,59.88477059000002,half_delay,4,15,2
+9104,independent,harrison,63.61177075299997,half_delay,3,15,3
+9104,independent,russellmitchell,71.08687530499992,higher_budget,2,16,3
+9104,independent,santos,70.46236741500002,higher_budget,2,13,5
+9104,independent,shaw,63.99237244300002,higher_budget,2,15,3
+9104,independent,wardbeck,52.401957063000054,half_delay,4,13,3
+9104,independent,wheeler,41.66681333800011,half_delay,5,15,1
+9104,independent,wilson,52.09086602699995,half_delay,5,14,2
