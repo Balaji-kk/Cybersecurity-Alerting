@@ -1,5 +1,5 @@
 # EADD intervention experiment
-Supplemental experiment for **EADD: A Methodological Framework for Analyzing Delayed Cybersecurity Alerting**. This directory contains frozen source and requirements, intervention protocol, exact input/feature SHA-256 identities, completed diagnostic outputs and the first checkpointed scored shard. It is a public **partial** snapshot, not a claim of complete classifier-level replication.
+Supplemental experiment for **Evidence Availability and Detection Decomposition: A Methodological Framework for Analyzing Delayed Cybersecurity Alerting**. This directory contains frozen source and requirements, intervention protocol, exact input/feature SHA-256 identities, completed diagnostic outputs and the first checkpointed scored shard. It is a public **partial** snapshot, not a claim of complete classifier-level replication.
 
 ## Snapshot scope
 - Historical availability/window/arrived-count record parity: 330/330 matches.
