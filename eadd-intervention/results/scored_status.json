@@ -1,13 +1,16 @@
 {
-  "completed_folds": 8,
+  "completed_folds": 48,
   "expected_folds": 48,
-  "completed_mapped_stage_observations": 55,
+  "completed_mapped_stage_observations": 330,
   "expected_mapped_stage_observations": 330,
-  "complete": false,
+  "complete": true,
   "scored_seeds": [
-    9104
+    9104,
+    9105
   ],
   "conditions": [
-    "independent"
+    "correlated",
+    "independent",
+    "outage"
   ]
 }

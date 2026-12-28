@@ -1,0 +1,41 @@
+REPLAY 9105 outage fox 10.1
+REPLAY 9105 outage harrison 12.7
+REPLAY 9105 outage russellmitchell 0.8
+REPLAY 9105 outage santos 2.4
+REPLAY 9105 outage shaw 1.3
+REPLAY 9105 outage wardbeck 2.0
+REPLAY 9105 outage wheeler 10.9
+REPLAY 9105 outage wilson 13.2
+FIT 9105 outage fox 31.4
+PREDICT 9105 outage fox 16.2
+COMPLETE 9105 outage fox [('baseline', 6, 7, 0.0), ('higher_budget', 6, 7, 0.0), ('half_delay', 6, 7, 0.05003), ('half_hop', 6, 7, 0.0)] 49.6
+FIT 9105 outage harrison 42.5
+PREDICT 9105 outage harrison 12.4
+COMPLETE 9105 outage harrison [('baseline', 6, 7, 0.0), ('higher_budget', 6, 7, 0.0), ('half_delay', 5, 7, 0.0), ('half_hop', 6, 7, 0.0)] 56.2
+FIT 9105 outage russellmitchell 61.0
+PREDICT 9105 outage russellmitchell 5.3
+COMPLETE 9105 outage russellmitchell [('baseline', 4, 7, 0.115), ('higher_budget', 4, 7, 0.115), ('half_delay', 4, 7, 0.0), ('half_hop', 4, 7, 0.115)] 67.2
+FIT 9105 outage santos 43.7
+REPLAY 9105 outage fox 10.2
+REPLAY 9105 outage harrison 14.0
+REPLAY 9105 outage russellmitchell 1.0
+REPLAY 9105 outage santos 2.2
+REPLAY 9105 outage shaw 1.1
+REPLAY 9105 outage wardbeck 1.6
+REPLAY 9105 outage wheeler 12.3
+REPLAY 9105 outage wilson 13.1
+FIT 9105 outage santos 40.0
+PREDICT 9105 outage santos 13.8
+COMPLETE 9105 outage santos [('baseline', 6, 7, 0.01043), ('higher_budget', 6, 7, 0.01043), ('half_delay', 6, 7, 0.0), ('half_hop', 6, 7, 0.01043)] 55.6
+FIT 9105 outage shaw 30.2
+PREDICT 9105 outage shaw 23.3
+COMPLETE 9105 outage shaw [('baseline', 3, 7, 0.0), ('higher_budget', 3, 7, 0.0), ('half_delay', 3, 7, 0.0), ('half_hop', 3, 7, 0.0)] 56.1
+FIT 9105 outage wardbeck 19.3
+PREDICT 9105 outage wardbeck 29.2
+COMPLETE 9105 outage wardbeck [('baseline', 6, 7, 0.10001), ('higher_budget', 6, 7, 0.10001), ('half_delay', 6, 7, 0.01667), ('half_hop', 6, 7, 0.10001)] 51.5
+FIT 9105 outage wheeler 4.3
+PREDICT 9105 outage wheeler 31.7
+COMPLETE 9105 outage wheeler [('baseline', 3, 6, 0.21684), ('higher_budget', 3, 6, 0.21684), ('half_delay', 4, 6, 0.11676), ('half_hop', 3, 6, 0.21684)] 39.1
+FIT 9105 outage wilson 22.2
+PREDICT 9105 outage wilson 28.6
+COMPLETE 9105 outage wilson [('baseline', 5, 7, 0.0), ('higher_budget', 5, 7, 0.0), ('half_delay', 5, 7, 0.04171), ('half_hop', 4, 7, 0.0)] 53.5

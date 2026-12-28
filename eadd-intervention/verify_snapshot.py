@@ -27,6 +27,14 @@ def main():
         assert len(sub)-z.available==z.unavailable
         assert z.available-z.feasible==z.window_deadline
         assert abs(z.feasible/len(sub)-z.relaxed_ceiling)<1e-12
+    status=json.loads((res/"scored_status.json").read_text())
+    assert status["complete"] and status["completed_folds"]==status["expected_folds"]==48
+    assert status["completed_mapped_stage_observations"]==status["expected_mapped_stage_observations"]==330
+    scenarios={"fox","harrison","russellmitchell","santos","shaw","wardbeck","wheeler","wilson"}
+    for seed in (9104,9105):
+        for condition in ("independent","correlated","outage"):
+            shard=res/"scored"/str(seed)/condition
+            assert {f.stem for f in shard.glob("*.json") if f.name!="config.json"}==scenarios
     for fp in (res/"scored").glob("*/*/config.json"):
         cfg=json.loads(fp.read_text())
         assert cfg["code_sha"]==sha(ROOT/"scored_intervention.py")
@@ -40,5 +48,5 @@ def main():
         assert json.loads((tmp/"scored_status.json").read_text())==json.loads((res/"scored_status.json").read_text())
         for name in ["scored_fold_results.csv","scored_stage_details.csv","scored_summary.csv","scored_fold_progress.csv","scored_paired_stage_changes.csv","scored_reason_transitions.csv"]:
             assert_frame_equal(pd.read_csv(tmp/name),pd.read_csv(res/name),check_exact=False,rtol=1e-12,atol=1e-12)
-    print("Verified public snapshot: 330 historical parity records, 48 new diagnostic folds, 8/48 scored folds. No raw replay or model fitting was performed.")
+    print("Verified public snapshot: 330 historical parity records, 48 new diagnostic folds, 48/48 scored folds (330 mapped-stage observations). No raw replay or model fitting was performed.")
 if __name__=="__main__":main()

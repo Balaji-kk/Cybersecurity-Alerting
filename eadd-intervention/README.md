@@ -1,10 +1,10 @@
 # EADD intervention experiment
-Supplemental experiment for **Evidence Availability and Detection Decomposition: A Methodological Framework for Analyzing Delayed Cybersecurity Alerting**. This directory contains frozen source and requirements, intervention protocol, exact input/feature SHA-256 identities, completed diagnostic outputs and the first checkpointed scored shard. It is a public **partial** snapshot, not a claim of complete classifier-level replication.
+Supplemental experiment for **Evidence Availability and Detection Decomposition: A Methodological Framework for Analyzing Delayed Cybersecurity Alerting**. This directory contains frozen source and requirements, intervention protocol, exact input/feature SHA-256 identities, completed diagnostic outputs and all 48 scored intervention checkpoints. The planned new-seed experiment is complete; the public archive permits outcome verification, not an independent full replay without the exact inputs.
 
-## Snapshot scope
+## Completed experiment scope
 - Historical availability/window/arrived-count record parity: 330/330 matches.
 - Newly replayed diagnostic folds: 48/48 (330 mapped-stage observations per geometry). The relaxed ceilings are not attained detector recall.
-- Full scored intervention: **8/48 folds**, 55/330 mapped observations (seed 9104, independent disruption, all eight scenarios). Do not report the first shard as the whole new benchmark.
+- Full scored intervention: **48/48 folds**, 330/330 mapped observations (seeds 9104 and 9105, independent/correlated/outage disruptions, all eight scenarios).
 - Historical budget sweep: separate from the new controlled higher-budget arm. New seeds reuse the same eight scenarios; no independent-scenario generalization or confirmatory p-values are claimed.
 
 See [PROTOCOL.md](PROTOCOL.md), [RESULTS.md](RESULTS.md), and [scored completion status](results/scored_status.json). Checkpoints and derived stage-level intervention outcomes are provided; raw event records, normalized telemetry, raw-feature Parquets, trained models and private input bundles are not redistributed.
